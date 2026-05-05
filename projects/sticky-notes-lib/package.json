@@ -1,6 +1,6 @@
 {
   "name": "sticky-notes-lib",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "description": "An Angular library for managing sticky notes with rich text editing capabilities",
   "keywords": [
@@ -26,13 +26,24 @@
   },
   "homepage": "https://github.com/shivampaliwal24/sticky_notes_lib#readme",
   "peerDependencies": {
-    "@angular/common": ">=16.0.0",
-    "@angular/core": ">=16.0.0",
-    "@angular/forms": ">=16.0.0",
-    "primeng": ">=15.0.0",
-    "primeicons": ">=6.0.0",
-    "quill": "^2.0.0",
-    "rxjs": "^7.8.0"
+    "@angular/common": "^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^20.0.0 || ^21.0.0",
+    "@angular/core": "^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^20.0.0 || ^21.0.0",
+    "@angular/forms": "^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^20.0.0 || ^21.0.0",
+    "primeng": ">=11.0.0",
+    "primeicons": ">=4.0.0",
+    "quill": "^1.3.0 || ^2.0.0",
+    "rxjs": "^6.5.0 || ^7.0.0"
+  },
+  "peerDependenciesMeta": {
+    "primeng": {
+      "optional": false
+    },
+    "primeicons": {
+      "optional": false
+    },
+    "quill": {
+      "optional": false
+    }
   },
   "dependencies": {
     "tslib": "^2.3.0"
