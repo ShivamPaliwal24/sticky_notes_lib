@@ -1,6 +1,7 @@
 {
   "name": "sticky-notes-lib",
   "version": "1.0.0",
+  "private": false,
   "description": "An Angular library for managing sticky notes with rich text editing capabilities",
   "keywords": [
     "angular",
