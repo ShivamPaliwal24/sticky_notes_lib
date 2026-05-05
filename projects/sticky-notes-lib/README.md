@@ -12,6 +12,12 @@ An Angular library for managing sticky notes with rich text editing capabilities
 - 🔄 Reactive forms integration
 - 🌐 RESTful API integration
 
+## Requirements
+
+- **Node.js**: `^16.14.0` or `>=18.13.0`
+- **Angular**: `>=16.0.0` (recommended: `>=21.0.0`)
+- **npm**: `>=6.0.0`
+
 ## Installation
 
 Install the library via npm:
@@ -25,8 +31,15 @@ npm install sticky-notes-lib
 Make sure you have the following peer dependencies installed:
 
 ```bash
-npm install @angular/common@^21.2.0 @angular/core@^21.2.0 @angular/forms@^21.2.0 rxjs@^7.8.0
+npm install @angular/common @angular/core @angular/forms primeng primeicons quill rxjs
 ```
+
+For specific versions:
+- **Angular 16+**: `npm install @angular/common@^16.0.0 @angular/core@^16.0.0 @angular/forms@^16.0.0`
+- **Angular 21+**: `npm install @angular/common@^21.2.0 @angular/core@^21.2.0 @angular/forms@^21.2.0`
+- **PrimeNG**: `npm install primeng@^15.0.0 primeicons@^6.0.0`
+- **Quill**: `npm install quill@^2.0.0`
+- **RxJS**: `npm install rxjs@^7.8.0`
 
 ## Usage
 

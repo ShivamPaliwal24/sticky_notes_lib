@@ -12,20 +12,24 @@
   ],
   "author": "Shivam Paliwal <shivam.paliwal&4484@gmail.com>",
   "license": "MIT",
+  "engines": {
+    "node": "^16.14.0 || >=18.13.0",
+    "npm": ">=6.0.0"
+  },
   "repository": {
     "type": "git",
-    "url": "https://github.com/shivampaliwal24/sticky-notes-lib.git"
+    "url": "https://github.com/shivampaliwal24/sticky_notes_lib.git"
   },
   "bugs": {
-    "url": "https://github.com/shivampaliwal24/sticky-notes-lib/issues"
+    "url": "https://github.com/shivampaliwal24/sticky_notes_lib/issues"
   },
-  "homepage": "https://github.com/shivampaliwal24/sticky-notes-lib#readme",
+  "homepage": "https://github.com/shivampaliwal24/sticky_notes_lib#readme",
   "peerDependencies": {
-    "@angular/common": "^21.2.0",
-    "@angular/core": "^21.2.0",
-    "@angular/forms": "^21.2.0",
-    "primeng": "^19.0.0",
-    "primeicons": "^7.0.0",
+    "@angular/common": ">=16.0.0",
+    "@angular/core": ">=16.0.0",
+    "@angular/forms": ">=16.0.0",
+    "primeng": ">=15.0.0",
+    "primeicons": ">=6.0.0",
     "quill": "^2.0.0",
     "rxjs": "^7.8.0"
   },

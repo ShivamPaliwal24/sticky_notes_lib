@@ -117,7 +117,7 @@ export class StickyNotesComponent {
   getNotes(): void {
     this.loading.show();
     this.stickynotesService.getNotesByIdAndPageCode(this.id, this.pageCode).subscribe(
-      (res) => {
+      (res: any) => {
         const notes = res?.body?.[0];
         if (notes) {
           this.masterData = notes;
@@ -179,7 +179,7 @@ export class StickyNotesComponent {
       : this.stickynotesService.addNotes(payload);
 
     request$.subscribe({
-      next: (response) => {
+      next: (response: any) => {
         this.commonMessageService.success(isEdit ? 'update' : 'add', successMsg);
         this.hasExistingNotes = true;
 
@@ -190,7 +190,7 @@ export class StickyNotesComponent {
         this.loading.hide();
         // this.visible = false;
       },
-      error: (error) => {
+      error: (error: any) => {
         this.commonMessageService.error('add', error?.error?.message || 'Failed to save notes');
         this.loading.hide();
       },
@@ -220,7 +220,7 @@ export class StickyNotesComponent {
         this.loading.hide();
         this.visible = false;
       },
-      error: (error) => {
+      error: (error: any) => {
         this.commonMessageService.error(
           'delete',
           error?.error?.message || 'Failed to delete notes',
