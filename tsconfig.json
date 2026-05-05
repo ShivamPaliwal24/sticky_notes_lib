@@ -12,6 +12,9 @@
     "isolatedModules": true,
     "experimentalDecorators": true,
     "importHelpers": true,
+    "paths": {
+      "sticky-notes-lib": ["./dist/sticky-notes-lib"]
+    },
     "target": "ES2022",
     "module": "preserve"
   },
@@ -28,6 +31,12 @@
     },
     {
       "path": "./tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/sticky-notes-lib/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/sticky-notes-lib/tsconfig.spec.json"
     }
   ]
 }

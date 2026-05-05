@@ -1,0 +1,97 @@
+.notes-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+
+  form {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  label {
+    color: #495057;
+    font-weight: 500;
+    font-size: 13px;
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .p-inputtext {
+    width: 100%;
+  }
+}
+
+#show-notes {
+  position: fixed;
+  z-index: 999;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  background: #365367;
+  right: 0;
+  border: 0;
+  width: 40px;
+  height: 40px;
+  padding: 5px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: translateY(-50%) scale(1.1);
+  }
+
+  .pi-bookmark {
+    font-size: 20px;
+    color: #fff;
+  }
+}
+
+:host ::ng-deep .p-sidebar-header {
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+:host ::ng-deep .p-sidebar-right {
+  display: flex;
+  top: 0 !important;
+  margin-top: 5vh;
+  flex-direction: column;
+  height: 85vh !important;
+}
+
+:host ::ng-deep .p-sidebar-content {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+:host ::ng-deep .p-sidebar-footer {
+  flex-shrink: 0;
+  padding: 1rem;
+  border-top: 1px solid #ddd;
+  background: #fff;
+}
+
+:host ::ng-deep .fixed-editor {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+:host ::ng-deep .fixed-editor .p-editor-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+:host ::ng-deep .fixed-editor .ql-container {
+  flex: 1;
+  overflow: hidden;
+}
+
+:host ::ng-deep .fixed-editor .ql-editor {
+  height: 100%;
+  overflow-y: auto;
+}

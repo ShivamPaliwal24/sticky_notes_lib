@@ -1,0 +1,78 @@
+<!-- Toast for notifications -->
+<p-toast position="top-right"></p-toast>
+
+<!-- PrimeNG Sidebar for Notes -->
+<p-sidebar
+  (onHide)="onSidebarHide()"
+  [(visible)]="visible"
+  [modal]="false"
+  [showCloseIcon]="true"
+  [style]="{ width: '40vw', height: '70vh' }"
+  position="right"
+>
+  <ng-template pTemplate="header">
+    <h3 class="p-mb-0">{{ title }}</h3>
+  </ng-template>
+
+  <div class="notes-content">
+    <form [formGroup]="notesForm">
+      <div class="p-field p-mb-3">
+        <label for="title">Title<span class="error">*</span></label>
+        <input
+          [placeholder]="title || 'Title'"
+          [readonly]="viewOnly"
+          class="p-inputtext-sm p-inputtext"
+          formControlName="title"
+          id="title"
+          pInputText
+          style="width: 100%"
+          type="text"
+        />
+      </div>
+      <p-editor
+        [modules]="modules"
+        [readonly]="viewOnly"
+        class="fixed-editor"
+        formControlName="notes"
+      ></p-editor>
+    </form>
+  </div>
+
+  <ng-template pTemplate="footer">
+    <div class="p-d-flex p-jc-end p-ai-center p-mt-3" style="gap: 10px">
+      <p-button
+        (click)="deleteNotes()"
+        *ngIf="hasExistingNotes && !viewOnly"
+        icon="pi pi-trash"
+        label="{{ generalTexts.deleteButton?.label || 'Delete' }}"
+        pRipple
+        styleClass="p-button-text p-button-danger"
+        type="button"
+      ></p-button>
+
+      <!-- Right side -->
+      <p-button
+        (click)="save()"
+        *ngIf="!viewOnly"
+        icon="pi pi-save"
+        label="{{
+          hasExistingNotes ? 'Update' : generalTexts.saveButton?.label || 'Save'
+        }}"
+        pRipple
+        styleClass="p-button-text"
+        type="button"
+      ></p-button>
+    </div>
+  </ng-template>
+</p-sidebar>
+
+<!-- Floating Notes Button -->
+<button
+  (click)="toggleEditor()"
+  [hidden]="visible"
+  [pTooltip]="generalTexts.notesButton?.label || 'Notes'"
+  class="notes-btn-right"
+  id="show-notes"
+>
+  <span class="pi pi-bookmark"></span>
+</button>

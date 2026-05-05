@@ -1,0 +1,36 @@
+{
+  "name": "sticky-notes-lib",
+  "version": "1.0.0",
+  "description": "An Angular library for managing sticky notes with rich text editing capabilities",
+  "keywords": [
+    "angular",
+    "sticky-notes",
+    "notes",
+    "rich-text-editor",
+    "angular-component",
+    "library"
+  ],
+  "author": "Shivam Paliwal <shivam.paliwal&4484@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shivampaliwal24/sticky-notes-lib.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shivampaliwal24/sticky-notes-lib/issues"
+  },
+  "homepage": "https://github.com/shivampaliwal24/sticky-notes-lib#readme",
+  "peerDependencies": {
+    "@angular/common": "^21.2.0",
+    "@angular/core": "^21.2.0",
+    "@angular/forms": "^21.2.0",
+    "primeng": "^19.0.0",
+    "primeicons": "^7.0.0",
+    "quill": "^2.0.0",
+    "rxjs": "^7.8.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}
